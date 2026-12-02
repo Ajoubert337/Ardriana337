@@ -1,6 +1,4 @@
 ## Hi, I'm Ardriana👋
-<!--
-
 I'm a Cybersecurity and Cloud Computing
 student who enjoys learning by doing.
 
@@ -15,4 +13,3 @@ documentation & what I'm building
 
 ⚡ Fun fact: 
 I believe consistency beats perfection.
--->
